@@ -1,0 +1,6 @@
+{
+  "name": "Rail Route 3D — 歐洲中央調度中心",
+  "description": "3D 歐洲中央車站鐵路調度模擬遊戲：鋪設軌道、切換道岔與號誌、護送 VIP 特快合約、處理緊急醫療與搶修任務，並配備純代碼 Web Audio 鐵道音效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

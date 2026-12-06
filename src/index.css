@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background-color: #1a1218;
+    color: #eef4fb;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 3D Projected Overlay Labels */
+.station-badge {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  background: rgba(11, 18, 30, 0.9);
+  border: 1px solid rgba(255, 179, 0, 0.65);
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #f8fafc;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}
+
+.station-badge.disconnected {
+  border-color: rgba(255, 61, 87, 0.8);
+  color: #ffb4be;
+}
+
+.station-badge small {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: #ffb300;
+}
+
+.station-badge.disconnected small {
+  color: #ff8093;
+}
+
+.train-tag {
+  position: absolute;
+  transform: translate(-50%, -135%);
+  background: rgba(12, 20, 32, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}
+
+.train-tag.vip {
+  border-color: #ffd54f;
+  background: rgba(45, 32, 6, 0.94);
+  color: #ffd54f;
+}
+
+.train-tag.medical {
+  border-color: #ff3d57;
+  background: rgba(45, 10, 18, 0.94);
+  color: #ff80ab;
+}
+
+.train-tag.maint {
+  border-color: #ff9100;
+  background: rgba(46, 26, 6, 0.94);
+  color: #ffab40;
+}
+
+.train-timer-bar {
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.18);
+  margin-top: 2px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.train-timer-fill {
+  height: 100%;
+  background: #ffd54f;
+  transition: width 0.1s linear;
+}
+
+.float-popup {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  font-weight: 800;
+  color: #00e676;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.92);
+  animation: floatUp 1.8s ease-out forwards;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.float-popup.gold {
+  color: #ffd54f;
+  font-size: 17px;
+}
+
+.float-popup.danger {
+  color: #ff3d57;
+  font-size: 16px;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -40%) scale(0.92);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, -95%) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -210%) scale(1);
+  }
+}
